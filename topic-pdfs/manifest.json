@@ -10,8 +10,8 @@
     },
     "Constraints": {
       "file": "topic-constraints.pdf",
-      "count": 75,
-      "pages": 3,
+      "count": 76,
+      "pages": 4,
       "sheets": 2,
       "fontMin": 8.6,
       "keyExtraPage": false
@@ -26,7 +26,7 @@
     },
     "Keys & Normalization": {
       "file": "topic-keys-normalization.pdf",
-      "count": 166,
+      "count": 168,
       "pages": 7,
       "sheets": 4,
       "fontMin": 8.6,
@@ -34,7 +34,7 @@
     },
     "SQL & Routines": {
       "file": "topic-sql-routines.pdf",
-      "count": 194,
+      "count": 196,
       "pages": 8,
       "sheets": 4,
       "fontMin": 7.4,
@@ -42,7 +42,7 @@
     },
     "Storage & Query": {
       "file": "topic-storage-query.pdf",
-      "count": 85,
+      "count": 86,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.6,
@@ -50,8 +50,8 @@
     },
     "Transactions & Recovery": {
       "file": "topic-transactions-recovery.pdf",
-      "count": 125,
-      "pages": 5,
+      "count": 126,
+      "pages": 6,
       "sheets": 3,
       "fontMin": 8.4,
       "keyExtraPage": false
@@ -92,10 +92,10 @@
     },
     "Integrity constraints": {
       "file": "chapter-integrity-constraints.pdf",
-      "count": 50,
-      "pages": 2,
-      "sheets": 1,
-      "fontMin": 8.6,
+      "count": 51,
+      "pages": 3,
+      "sheets": 2,
+      "fontMin": 9,
       "keyExtraPage": false
     },
     "Relational algebra & calculus": {
@@ -108,7 +108,7 @@
     },
     "Normalization & decomposition": {
       "file": "chapter-normalization-decomposition.pdf",
-      "count": 79,
+      "count": 80,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.8,
@@ -116,7 +116,7 @@
     },
     "Keys & functional dependencies": {
       "file": "chapter-keys-functional-dependencies.pdf",
-      "count": 87,
+      "count": 88,
       "pages": 4,
       "sheets": 2,
       "fontMin": 9.4,
@@ -140,7 +140,7 @@
     },
     "SQL commands": {
       "file": "chapter-sql-commands.pdf",
-      "count": 19,
+      "count": 21,
       "pages": 1,
       "sheets": 1,
       "fontMin": 10.2,
@@ -156,7 +156,7 @@
     },
     "Physical files & hashing": {
       "file": "chapter-physical-files-hashing.pdf",
-      "count": 30,
+      "count": 31,
       "pages": 2,
       "sheets": 1,
       "fontMin": 9.4,
@@ -180,7 +180,7 @@
     },
     "Transactions & serializability": {
       "file": "chapter-transactions-serializability.pdf",
-      "count": 76,
+      "count": 77,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.6,
