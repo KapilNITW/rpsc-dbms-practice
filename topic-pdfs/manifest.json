@@ -2,7 +2,7 @@
   "topics": {
     "Fundamentals & ER": {
       "file": "topic-fundamentals-er.pdf",
-      "count": 137,
+      "count": 145,
       "pages": 6,
       "sheets": 3,
       "fontMin": 8.6,
@@ -10,7 +10,7 @@
     },
     "Constraints": {
       "file": "topic-constraints.pdf",
-      "count": 74,
+      "count": 75,
       "pages": 3,
       "sheets": 2,
       "fontMin": 8.6,
@@ -18,7 +18,7 @@
     },
     "Relational Algebra": {
       "file": "topic-relational-algebra.pdf",
-      "count": 108,
+      "count": 109,
       "pages": 5,
       "sheets": 3,
       "fontMin": 8.4,
@@ -26,7 +26,7 @@
     },
     "Keys & Normalization": {
       "file": "topic-keys-normalization.pdf",
-      "count": 160,
+      "count": 163,
       "pages": 7,
       "sheets": 4,
       "fontMin": 8.6,
@@ -34,7 +34,7 @@
     },
     "SQL & Routines": {
       "file": "topic-sql-routines.pdf",
-      "count": 189,
+      "count": 191,
       "pages": 8,
       "sheets": 4,
       "fontMin": 7.4,
@@ -60,7 +60,7 @@
   "chapters": {
     "Fundamentals & architecture": {
       "file": "chapter-fundamentals-architecture.pdf",
-      "count": 61,
+      "count": 64,
       "pages": 3,
       "sheets": 2,
       "fontMin": 9.2,
@@ -68,7 +68,7 @@
     },
     "ER modeling & mapping": {
       "file": "chapter-er-modeling-mapping.pdf",
-      "count": 70,
+      "count": 75,
       "pages": 3,
       "sheets": 2,
       "fontMin": 9,
@@ -92,15 +92,15 @@
     },
     "Integrity constraints": {
       "file": "chapter-integrity-constraints.pdf",
-      "count": 49,
+      "count": 50,
       "pages": 2,
       "sheets": 1,
-      "fontMin": 8.8,
+      "fontMin": 8.6,
       "keyExtraPage": false
     },
     "Relational algebra & calculus": {
       "file": "chapter-relational-algebra-calculus.pdf",
-      "count": 108,
+      "count": 109,
       "pages": 5,
       "sheets": 3,
       "fontMin": 8.4,
@@ -108,7 +108,7 @@
     },
     "Normalization & decomposition": {
       "file": "chapter-normalization-decomposition.pdf",
-      "count": 76,
+      "count": 78,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.8,
@@ -116,7 +116,7 @@
     },
     "Keys & functional dependencies": {
       "file": "chapter-keys-functional-dependencies.pdf",
-      "count": 84,
+      "count": 85,
       "pages": 4,
       "sheets": 2,
       "fontMin": 9.4,
@@ -140,7 +140,7 @@
     },
     "SQL commands": {
       "file": "chapter-sql-commands.pdf",
-      "count": 14,
+      "count": 16,
       "pages": 1,
       "sheets": 1,
       "fontMin": 10.2,
