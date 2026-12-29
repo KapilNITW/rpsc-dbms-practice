@@ -2,15 +2,15 @@
   "topics": {
     "Fundamentals & ER": {
       "file": "topic-fundamentals-er.pdf",
-      "count": 115,
-      "pages": 5,
+      "count": 137,
+      "pages": 6,
       "sheets": 3,
       "fontMin": 8.6,
       "keyExtraPage": false
     },
     "Constraints": {
       "file": "topic-constraints.pdf",
-      "count": 68,
+      "count": 74,
       "pages": 3,
       "sheets": 2,
       "fontMin": 8.6,
@@ -18,31 +18,31 @@
     },
     "Relational Algebra": {
       "file": "topic-relational-algebra.pdf",
-      "count": 97,
-      "pages": 4,
-      "sheets": 2,
+      "count": 108,
+      "pages": 5,
+      "sheets": 3,
       "fontMin": 8.4,
       "keyExtraPage": false
     },
     "Keys & Normalization": {
       "file": "topic-keys-normalization.pdf",
-      "count": 148,
-      "pages": 6,
-      "sheets": 3,
+      "count": 160,
+      "pages": 7,
+      "sheets": 4,
       "fontMin": 8.6,
       "keyExtraPage": false
     },
     "SQL & Routines": {
       "file": "topic-sql-routines.pdf",
-      "count": 161,
-      "pages": 7,
+      "count": 189,
+      "pages": 8,
       "sheets": 4,
       "fontMin": 7.4,
       "keyExtraPage": false
     },
     "Storage & Query": {
       "file": "topic-storage-query.pdf",
-      "count": 83,
+      "count": 85,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.6,
@@ -50,7 +50,7 @@
     },
     "Transactions & Recovery": {
       "file": "topic-transactions-recovery.pdf",
-      "count": 104,
+      "count": 125,
       "pages": 5,
       "sheets": 3,
       "fontMin": 8.4,
@@ -60,7 +60,7 @@
   "chapters": {
     "Fundamentals & architecture": {
       "file": "chapter-fundamentals-architecture.pdf",
-      "count": 55,
+      "count": 61,
       "pages": 3,
       "sheets": 2,
       "fontMin": 9.2,
@@ -68,7 +68,7 @@
     },
     "ER modeling & mapping": {
       "file": "chapter-er-modeling-mapping.pdf",
-      "count": 54,
+      "count": 70,
       "pages": 3,
       "sheets": 2,
       "fontMin": 9,
@@ -84,39 +84,39 @@
     },
     "Referential integrity & FK": {
       "file": "chapter-referential-integrity-fk.pdf",
-      "count": 24,
+      "count": 25,
       "pages": 1,
       "sheets": 1,
-      "fontMin": 8.4,
+      "fontMin": 8.2,
       "keyExtraPage": false
     },
     "Integrity constraints": {
       "file": "chapter-integrity-constraints.pdf",
-      "count": 44,
+      "count": 49,
       "pages": 2,
       "sheets": 1,
-      "fontMin": 9.2,
+      "fontMin": 8.8,
       "keyExtraPage": false
     },
     "Relational algebra & calculus": {
       "file": "chapter-relational-algebra-calculus.pdf",
-      "count": 97,
-      "pages": 4,
-      "sheets": 2,
+      "count": 108,
+      "pages": 5,
+      "sheets": 3,
       "fontMin": 8.4,
       "keyExtraPage": false
     },
     "Normalization & decomposition": {
       "file": "chapter-normalization-decomposition.pdf",
-      "count": 72,
-      "pages": 3,
+      "count": 76,
+      "pages": 4,
       "sheets": 2,
       "fontMin": 8.8,
       "keyExtraPage": false
     },
     "Keys & functional dependencies": {
       "file": "chapter-keys-functional-dependencies.pdf",
-      "count": 76,
+      "count": 84,
       "pages": 4,
       "sheets": 2,
       "fontMin": 9.4,
@@ -124,7 +124,7 @@
     },
     "SQL queries & NULL": {
       "file": "chapter-sql-queries-null.pdf",
-      "count": 129,
+      "count": 148,
       "pages": 6,
       "sheets": 3,
       "fontMin": 6.8,
@@ -132,15 +132,15 @@
     },
     "Views, routines & assertions": {
       "file": "chapter-views-routines-assertions.pdf",
-      "count": 24,
-      "pages": 1,
+      "count": 27,
+      "pages": 2,
       "sheets": 1,
       "fontMin": 9,
       "keyExtraPage": false
     },
     "SQL commands": {
       "file": "chapter-sql-commands.pdf",
-      "count": 8,
+      "count": 14,
       "pages": 1,
       "sheets": 1,
       "fontMin": 10.2,
@@ -156,7 +156,7 @@
     },
     "Physical files & hashing": {
       "file": "chapter-physical-files-hashing.pdf",
-      "count": 28,
+      "count": 30,
       "pages": 2,
       "sheets": 1,
       "fontMin": 9.4,
@@ -180,15 +180,15 @@
     },
     "Transactions & serializability": {
       "file": "chapter-transactions-serializability.pdf",
-      "count": 69,
-      "pages": 3,
+      "count": 76,
+      "pages": 4,
       "sheets": 2,
       "fontMin": 8.6,
       "keyExtraPage": false
     },
     "Recovery & logs": {
       "file": "chapter-recovery-logs.pdf",
-      "count": 10,
+      "count": 15,
       "pages": 1,
       "sheets": 1,
       "fontMin": 10.2,
@@ -196,10 +196,10 @@
     },
     "Concurrency control & locks": {
       "file": "chapter-concurrency-control-locks.pdf",
-      "count": 25,
-      "pages": 1,
+      "count": 34,
+      "pages": 2,
       "sheets": 1,
-      "fontMin": 8.6,
+      "fontMin": 8.8,
       "keyExtraPage": false
     }
   }
