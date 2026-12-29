@@ -2,7 +2,7 @@
   "topics": {
     "Fundamentals & ER": {
       "file": "topic-fundamentals-er.pdf",
-      "count": 145,
+      "count": 146,
       "pages": 6,
       "sheets": 3,
       "fontMin": 8.6,
@@ -26,7 +26,7 @@
     },
     "Keys & Normalization": {
       "file": "topic-keys-normalization.pdf",
-      "count": 163,
+      "count": 166,
       "pages": 7,
       "sheets": 4,
       "fontMin": 8.6,
@@ -34,7 +34,7 @@
     },
     "SQL & Routines": {
       "file": "topic-sql-routines.pdf",
-      "count": 191,
+      "count": 194,
       "pages": 8,
       "sheets": 4,
       "fontMin": 7.4,
@@ -68,8 +68,8 @@
     },
     "ER modeling & mapping": {
       "file": "chapter-er-modeling-mapping.pdf",
-      "count": 75,
-      "pages": 3,
+      "count": 76,
+      "pages": 4,
       "sheets": 2,
       "fontMin": 9,
       "keyExtraPage": false
@@ -108,7 +108,7 @@
     },
     "Normalization & decomposition": {
       "file": "chapter-normalization-decomposition.pdf",
-      "count": 78,
+      "count": 79,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.8,
@@ -116,7 +116,7 @@
     },
     "Keys & functional dependencies": {
       "file": "chapter-keys-functional-dependencies.pdf",
-      "count": 85,
+      "count": 87,
       "pages": 4,
       "sheets": 2,
       "fontMin": 9.4,
@@ -140,7 +140,7 @@
     },
     "SQL commands": {
       "file": "chapter-sql-commands.pdf",
-      "count": 16,
+      "count": 19,
       "pages": 1,
       "sheets": 1,
       "fontMin": 10.2,
