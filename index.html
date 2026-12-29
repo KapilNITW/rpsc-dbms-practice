@@ -1,51 +1,7 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#112c43">
-<title>DBMS PYQ Practice · Set 2</title>
-<meta name="description" content="71 additional exam-based DBMS questions with instant explanations.">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="hero">
- <div class="wrap">
-  <div class="tag">RPSC PROGRAMMER · PAPER I</div>
-  <h1>DBMS PYQ practice</h1>
-  <div class="intro">Set 2 · <span id="totalHeader">71</span> additional sourced questions · Tap an answer to check it instantly.</div>
-  <div class="stats" aria-label="Practice progress">
-    <div><span id="attempted">0/71</span><small>Attempted</small></div>
-    <div><span id="correct" class="correctStat">0</span><small>Correct</small></div>
-    <div><span id="incorrect" class="wrongStat">0</span><small>Incorrect</small></div>
-    <div><span id="accuracy">–</span><small>Accuracy</small></div>
-  </div>
-  <div class="progress" role="progressbar" aria-label="Questions attempted" aria-valuemin="0" aria-valuemax="71" aria-valuenow="0"><div id="bar"></div></div>
-  <div class="savehint">Progress is saved in this browser.</div>
- </div>
-</header>
-<main class="wrap">
-<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><a href="series.html" style="flex:1 1 160px;padding:13px;border-radius:10px;background:#172554;color:white;text-decoration:none;font-weight:700;text-align:center">30 Predicted Mock Tests</a><a href="series.html#wrong" style="flex:1 1 145px;padding:13px;border-radius:10px;background:#fee2e2;color:#991b1b;text-decoration:none;font-weight:700;text-align:center">Wrong Attempted (<span data-wrong-count>0</span>)</a></div>
-<div style="margin:16px 0"><a href="advanced.html" style="display:block;background:#1d4ed8;color:white;padding:14px 16px;border-radius:10px;text-align:center;text-decoration:none;font-weight:700">Advanced Bank: 250 questions + 30-question predicted mock</a></div>
- <section class="filterPanel" aria-label="Filter questions">
-  <div class="filterhead"><h2>Choose practice</h2><button id="reset" class="quiet" type="button">Reset progress</button></div>
-  <div class="filters">
-    <label>Topic<select id="topic"><option value="">All topics</option></select></label>
-    <label>Exam<select id="group"><option value="">All exams</option></select></label>
-    <label>Status<select id="status"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="wrong">Incorrect</option><option value="correct">Correct</option></select></label>
-  </div>
-  <div class="subrow"><span id="filtercount"></span><div class="seg" aria-label="Display mode"><button id="oneMode" class="active" type="button" aria-pressed="true">One at a time</button><button id="sheetMode" type="button" aria-pressed="false">Full sheet</button></div></div>
- </section>
- <nav class="navtop" id="navtop" aria-label="Navigate questions">
-  <button id="prev" type="button" class="secondary">Previous</button>
-  <button id="gridToggle" type="button" class="numberButton" aria-expanded="false" aria-controls="numberGrid">Question 1 / 71</button>
-  <button id="next" type="button" class="primary">Next</button>
- </nav>
- <div class="numberGrid" id="numberGrid" hidden></div>
- <section id="questions" aria-live="off"></section>
- <div id="bottomnav" class="bottomnav"><button id="prevBottom" class="secondary" type="button">Previous</button><button id="nextBottom" class="primary" type="button">Next question</button></div>
- <section class="footnote"><strong>About the questions</strong><p>Additional PYQs from the RPSC / RSSB, other state exams, GATE and UGC NET. Stems and longer choices are rephrased for revision; exam references are available with explanations. Single-answer questions check immediately; MSQ checkboxes and numerical answers are checked on submission. Answers are concept-checked, not all independently verified against official keys.</p></section>
-</main>
-<div id="toast" role="status" aria-live="polite"></div>
-<script src="questions.js"></script><script src="wrong-store.js"></script>
-<script src="app.js"></script>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a1728"><title>RPSC DBMS • Exam Lab</title><link rel="stylesheet" href="hub.css"></head>
+<body><header class="top"><div class="wrap"><div class="brand"><span class="brandicon">🗄️</span><div><strong>DBMS EXAM LAB</strong><small>RPSC Programmer · Paper I</small></div></div><button id="theme" class="quiet" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap"><section class="hero"><div><span class="eyebrow">EXAM-FOCUSED • DATABASE MANAGEMENT SYSTEMS</span><h1>Master DBMS.</h1><p>500 priority PYQs, an expanded question bank, 40 timed mocks, Hinglish notes and a personal revision queue.</p></div><div class="stats" id="stats"></div></section>
+<nav class="tabs" aria-label="Sections"><a href="#practice" data-tab="practice">PYQ Bank</a><a href="#mocks" data-tab="mocks">40 Mocks</a><a href="#wrong" data-tab="wrong">Wrong Attempted <span id="wrongBadge"></span></a><a href="#repeated" data-tab="repeated">Repeated Patterns</a><a href="#history" data-tab="history">History</a><a href="#advanced" data-tab="advanced">Original Practice Bank</a><a href="notes.html">Notes & Analysis</a></nav>
+<div id="storageWarning" class="note" hidden>Browser storage is unavailable. Download progress before closing this page.</div><div id="app" aria-live="polite"></div><footer><p><a class="button secondary" href="master-book.pdf" target="_blank" rel="noopener">Master Book PDF</a> <a class="button secondary" href="offline.html" download="DBMS_Complete_Offline_Updated.html">Download Offline App</a></p><p>Progress is stored on this device. Previous DBMS attempts are imported automatically. You can restore an older DBMS backup here too.</p><button id="export" class="secondary">Download Progress</button> <label class="button secondary" for="import">Restore Progress</label><input id="import" type="file" accept="application/json" hidden><p class="small">Original legacy layouts remain available below. PYQ references and source links are provided for verification; adapted wording is used when appropriate. Mock questions are original and not a guarantee of the upcoming exam. <a href="https://kapilnitw.github.io/rpsc-networking-practice/">Networking Exam Lab ↗</a> · <a href="legacy-practice.html">Original practice layout</a> · <a href="legacy-series.html">Original mock layout</a></p></footer></main>
+<script src="hub-data.js"></script><script src="hub.js"></script></body></html>
