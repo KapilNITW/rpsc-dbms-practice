@@ -1,0 +1,147 @@
+{
+  "topics": {
+    "file": "all-practice.pdf",
+    "count": 907,
+    "pages": 40,
+    "sheets": 20,
+    "topics": 7,
+    "bookmarks": [
+      [
+        1,
+        "Fundamentals & ER (146 Q)",
+        1
+      ],
+      [
+        1,
+        "Constraints (76 Q)",
+        7
+      ],
+      [
+        1,
+        "Relational Algebra (109 Q)",
+        11
+      ],
+      [
+        1,
+        "Keys & Normalization (168 Q)",
+        16
+      ],
+      [
+        1,
+        "SQL & Routines (196 Q)",
+        23
+      ],
+      [
+        1,
+        "Storage & Query (86 Q)",
+        31
+      ],
+      [
+        1,
+        "Transactions & Recovery (126 Q)",
+        35
+      ]
+    ],
+    "bytes": 625378
+  },
+  "chapters": {
+    "file": "all-chapters.pdf",
+    "count": 907,
+    "pages": 47,
+    "sheets": 24,
+    "topics": 18,
+    "bookmarks": [
+      [
+        1,
+        "Fundamentals & architecture (64 Q)",
+        1
+      ],
+      [
+        1,
+        "ER modeling & mapping (76 Q)",
+        4
+      ],
+      [
+        1,
+        "Relational / OO models (6 Q)",
+        8
+      ],
+      [
+        1,
+        "Relational algebra & calculus (109 Q)",
+        9
+      ],
+      [
+        1,
+        "Keys & functional dependencies (88 Q)",
+        14
+      ],
+      [
+        1,
+        "Normalization & decomposition (80 Q)",
+        18
+      ],
+      [
+        1,
+        "Integrity constraints (51 Q)",
+        22
+      ],
+      [
+        1,
+        "Referential integrity & FK (25 Q)",
+        25
+      ],
+      [
+        1,
+        "SQL commands (21 Q)",
+        26
+      ],
+      [
+        1,
+        "SQL queries & NULL (148 Q)",
+        27
+      ],
+      [
+        1,
+        "Views, routines & assertions (27 Q)",
+        33
+      ],
+      [
+        1,
+        "Physical files & hashing (31 Q)",
+        35
+      ],
+      [
+        1,
+        "Index types (21 Q)",
+        37
+      ],
+      [
+        1,
+        "B/B+ trees (27 Q)",
+        38
+      ],
+      [
+        1,
+        "Query optimization & joins (7 Q)",
+        40
+      ],
+      [
+        1,
+        "Transactions & serializability (77 Q)",
+        41
+      ],
+      [
+        1,
+        "Concurrency control & locks (34 Q)",
+        45
+      ],
+      [
+        1,
+        "Recovery & logs (15 Q)",
+        47
+      ]
+    ],
+    "bytes": 765716
+  }
+}

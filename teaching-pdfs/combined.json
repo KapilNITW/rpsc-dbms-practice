@@ -1,0 +1,47 @@
+{
+  "topics": {
+    "file": "all-practice.pdf",
+    "count": 80,
+    "pages": 7,
+    "sheets": 4,
+    "topics": 7,
+    "bookmarks": [
+      [
+        1,
+        "Fundamentals & ER (17 Q)",
+        1
+      ],
+      [
+        1,
+        "Constraints (19 Q)",
+        2
+      ],
+      [
+        1,
+        "Relational Algebra (4 Q)",
+        3
+      ],
+      [
+        1,
+        "Keys & Normalization (13 Q)",
+        4
+      ],
+      [
+        1,
+        "SQL & Routines (19 Q)",
+        5
+      ],
+      [
+        1,
+        "Storage & Query (3 Q)",
+        6
+      ],
+      [
+        1,
+        "Transactions & Recovery (5 Q)",
+        7
+      ]
+    ],
+    "bytes": 139662
+  }
+}
